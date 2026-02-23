@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RickRoll Mischief Lab</title>
+  <meta name="description" content="A playful anti-boring web experience full of harmless chaos and Rickroll traps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <main class="page">
+    <header class="hero card reveal">
+      <p class="kicker">EXPERIMENT 404</p>
+      <h1>RickRoll Mischief Lab</h1>
+      <p class="subtitle">A totally serious innovation in harmless internet chaos.</p>
+      <div class="hero-actions">
+        <button id="surpriseBtn" class="btn btn-primary">Launch Surprise</button>
+        <button id="notRickBtn" class="btn btn-danger">Definitely Not A Rickroll</button>
+      </div>
+    </header>
+
+    <section class="grid reveal delay-1">
+      <article class="card panel">
+        <h2>Chaos Console</h2>
+        <p>Tap buttons. Pretend you are in control. You are not in control.</p>
+        <div class="button-row">
+          <button id="chaosBtn" class="btn btn-ghost">Activate Chaos Mode</button>
+          <button id="safeBtn" class="btn btn-safe">Open Safe Link</button>
+        </div>
+        <div class="status">
+          <p><span>Trust score:</span> <strong id="trustScore">0</strong></p>
+          <p><span>Rickroll count:</span> <strong id="rollCount">0</strong></p>
+        </div>
+      </article>
+
+      <article class="card panel">
+        <h2>Meme Radar</h2>
+        <p id="ticker">Calibrating meme satellites...</p>
+        <div class="radar">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+          <div class="dot"></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="card reveal delay-2">
+      <h2>Secret Protocol</h2>
+      <p>Type the Konami code anywhere on this page for an elite surprise.</p>
+      <p class="code">Up Up Down Down Left Right Left Right B A</p>
+    </section>
+
+    <footer class="reveal delay-3">
+      <p>Built for fun. Keep it friendly. Keep it weird.</p>
+    </footer>
+  </main>
+
+  <div id="rollModal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-content">
+      <button class="close" id="closeModal" aria-label="Close">x</button>
+      <h3>You have been respectfully Rickrolled</h3>
+      <div class="video-wrap">
+        <iframe
+          id="rollFrame"
+          title="Never Gonna Give You Up"
+          src=""
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="fallback">If video is blocked, <a id="fallbackLink" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noopener noreferrer">open it in a new tab</a>.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
